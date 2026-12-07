@@ -529,7 +529,7 @@ void Podo::UpdatePrepareStateGUI(ImGuiViewport* pImGuiViewPort, ImVec2 imGuiCent
 		ThrowIfNull(PIXLoadLatestWinPixTimingCapturerLibrary());
 
 		PIXCaptureParameters captureParameters = {};
-		captureParameters.TimingCaptureParameters.FileName				= L"PodoRendererProfile.wpix";
+		captureParameters.TimingCaptureParameters.FileName				= L"PodoVideoGameProfile.wpix";
 		captureParameters.TimingCaptureParameters.CaptureCpuSamples		= true;
 		captureParameters.TimingCaptureParameters.CpuSamplesPerSecond	= 4000;
 		captureParameters.TimingCaptureParameters.CaptureGpuTiming		= true;
